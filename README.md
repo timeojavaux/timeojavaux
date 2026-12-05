@@ -19,4 +19,4 @@ I enjoy software / web development, data and electronics.
 - Business Intelligence intern at **CHU Dijon Bourgogne** (SQL on Oracle, SAP BusinessObjects)
 ---
  
-🌐 [Portfolio](https://timeojavaux.github.io) · 💼 [LinkedIn](https://linkedin.com/in/timeojavaux) · ✉️ [timeo.javaux@gmail.com](mailto:timeo.javaux@gmail.com)
+🌐 [Portfolio](https://timeojavaux.fr) · 💼 [LinkedIn](https://linkedin.com/in/timeojavaux) · ✉️ [timeo.javaux@gmail.com](mailto:timeo.javaux@gmail.com)
