@@ -3,8 +3,6 @@
 Third-year computer science student (BUT Informatique) at IUT Dijon-Auxerre, France.
 I enjoy software / web development, data and electronics.
  
-> 🔎 **Looking for an internship** of 13 to 16 weeks, from **March 15 to July 2, 2027**.
- 
 ---
  
 **Currently**
