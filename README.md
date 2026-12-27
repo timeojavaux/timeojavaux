@@ -6,8 +6,8 @@ I enjoy software / web development, data and electronics.
 ---
  
 **Currently**
-- Building **Antre2Verres**, a client/server web platform for a bar-restaurant in Dijon (ASP.NET, Angular, MariaDB, Scrum)
-- Planning a home server on a **Raspberry Pi** to host bots, photos and small websites
+[ ] Planning a home server on a **Raspberry Pi** to host bots, photos and small websites
+[x] Building **Antre2Verres**, a client/server web platform for a bar-restaurant in Dijon (ASP.NET, Angular, MariaDB, Scrum)
 
 **Main stack**
  
